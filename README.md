@@ -71,7 +71,7 @@ This project serves as both a **functional AI assistant** and a **comprehensive 
 
 | Category | Technologies |
 |----------|-------------|
-| **Frontend Framework** | ![React](https://img.shields.io/badge/-React_18-61DAFB?logo=react&logoColor=black) |
+| **Frontend Framework** | ![React](https://img.shields.io/badge/-React_19-61DAFB?logo=react&logoColor=black) |
 | **Language** | ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?logo=typescript&logoColor=white) |
 | **Styling** | ![Tailwind](https://img.shields.io/badge/-TailwindCSS-38B2AC?logo=tailwindcss&logoColor=white) `lucide-react` `react-icons` |
 | **Build Tool** | ![Vite](https://img.shields.io/badge/-Vite-646CFF?logo=vite&logoColor=white) |
